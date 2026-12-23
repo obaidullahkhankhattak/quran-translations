@@ -1,0 +1,98 @@
+{
+ "en.khattab": {
+  "bytes": 875141,
+  "sha": "3118a8b19477"
+ },
+ "en.wahiduddin": {
+  "bytes": 840224,
+  "sha": "2184fae9e1f4"
+ },
+ "en.daryabadi": {
+  "bytes": 857628,
+  "sha": "45be8b600b95"
+ },
+ "en.hilali": {
+  "bytes": 1125664,
+  "sha": "d84cfd595674"
+ },
+ "en.maududi": {
+  "bytes": 938885,
+  "sha": "004715ccf9b9"
+ },
+ "en.taqiusmani": {
+  "bytes": 911544,
+  "sha": "2c1cfaac4401"
+ },
+ "en.pickthall": {
+  "bytes": 841235,
+  "sha": "13dcaaea9668"
+ },
+ "en.rowwad": {
+  "bytes": 842976,
+  "sha": "aad991cc1927"
+ },
+ "en.mubarakpuri": {
+  "bytes": 888446,
+  "sha": "8a00ea0fcf5a"
+ },
+ "en.itani": {
+  "bytes": 773856,
+  "sha": "212530589536"
+ },
+ "en.yusufali": {
+  "bytes": 919649,
+  "sha": "4f57ddd7f18c"
+ },
+ "ur.taqiusmani": {
+  "bytes": 1671768,
+  "sha": "e6bcac963c79"
+ },
+ "ur.israr": {
+  "bytes": 1530621,
+  "sha": "1905ce190ce3"
+ },
+ "ur.bhutvi": {
+  "bytes": 1495875,
+  "sha": "4f752cf99973"
+ },
+ "ur.ahmedali": {
+  "bytes": 1274709,
+  "sha": "04a8eba30f79"
+ },
+ "ur.thanvi": {
+  "bytes": 1708670,
+  "sha": "724d0d6741ff"
+ },
+ "ur.jalandhry": {
+  "bytes": 1426592,
+  "sha": "e997de03055f"
+ },
+ "ur.qadri": {
+  "bytes": 1812776,
+  "sha": "ab2798dc751c"
+ },
+ "ur.kanzuliman": {
+  "bytes": 1211467,
+  "sha": "ae224d5bd566"
+ },
+ "ur.mahmoodulhassan": {
+  "bytes": 1214603,
+  "sha": "142012944af8"
+ },
+ "ur.junagarhi": {
+  "bytes": 1427509,
+  "sha": "6dc8fd9da9af"
+ },
+ "ur.maududi": {
+  "bytes": 1534135,
+  "sha": "8d56c29f5bf3"
+ },
+ "ur.tafsirulquran": {
+  "bytes": 1430222,
+  "sha": "5a7a14478f10"
+ },
+ "ur.tibyan": {
+  "bytes": 1447846,
+  "sha": "49ea28e4f0ba"
+ }
+}
